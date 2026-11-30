@@ -4,7 +4,7 @@ publish = "dist"
 
 [build.environment]
 NODE_VERSION = "24"
-VITE_SITE_URL = "https://preview-abamev.netlify.app"
+VITE_SITE_URL = "https://abamev.org.br"
 
 [[headers]]
 for = "/_astro/*"
